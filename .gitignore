@@ -1,0 +1,62 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# ======================
+# Streamlit
+# ======================
+.streamlit/
+
+# Streamlit cache
+.cache/
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# IDEs
+# ======================
+.vscode/
+.idea/
+*.swp
+
+# ======================
+# OS Files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Jupyter (if used)
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# Environment variables
+# ======================
+.env
+.env.*
+
+# ======================
+# LangChain / app temp files
+# ======================
+langchain_cache/
+*.sqlite3
+
+# ======================
+# Misc
+# ======================
+*.tmp
